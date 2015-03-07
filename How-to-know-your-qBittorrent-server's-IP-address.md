@@ -16,4 +16,4 @@ If your server is running on Linux, to know your server's IP address just type t
               collisions:0 txqueuelen:1000 
               RX byte
 
-Replace eth0 for your network interface. In this example, the IP address is 192.168.1.115 
+Replace eth0 for your network interface. In this example, the IP address is **192.168.1.115 **
