@@ -4,8 +4,6 @@
 Here you will find information about how to set up your qBittorrent Client for Android!
 
 - How to know your qBittorrent Server's IP address
-    - On Windows
-    - On Mac
-    - On Linux
+- Enabling qBittorrent WebUI
 - Setting qBittorrent Client
 
