@@ -10,7 +10,7 @@
 4. To find the IP address, click on the TCP/IP tab.
 ![](https://kb.wisc.edu/images/group1/6526/ip-addr.gif)
 
-In this example, the IP address is 72.44.0.152
+In this example, the IP address is **72.44.0.152**
 
 ## Linux
 
