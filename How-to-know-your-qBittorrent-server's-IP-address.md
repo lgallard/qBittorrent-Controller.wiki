@@ -10,8 +10,8 @@
 3. Under "Show:", select the network interface that you want the IP/MAC address for. Generally, this will either be Built-In Ethernet or Airport.
 
 ![](https://kb.wisc.edu/images/group1/6526/show.gif)
-4. To find the IP address, click on the TCP/IP tab.
 
+4. To find the IP address, click on the TCP/IP tab.
 ![](https://kb.wisc.edu/images/group1/6526/ip-addr.gif)
 
 In this example, the IP address is 72.44.0.152
