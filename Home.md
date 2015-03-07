@@ -3,7 +3,8 @@
 
 Here you will find information about how to set up your qBittorrent Client for Android!
 
-- How to know your qBittorrent Server's IP address
+- How to know your qBittorrent server's IP address
 - [How to enable the qBittorrent Web UI](https://github.com/lgallard/qBittorrent-Client/wiki/How-to-enable-the-qBittorrent-Web-UI)
 - Setting qBittorrent Client
+- How to know your qBittorrent version
 
