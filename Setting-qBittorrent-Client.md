@@ -17,7 +17,7 @@ To connect to qBittorrent you must provide the following values:
 5. **Connection port**: Port where your qBittorrent server is listening. By default is  _8080_.
 6. **Username**: The username used to connect to your qBittorrent server.  Default: _admin_
 7. Password: The password used to connect to your qBittorrent server.  Default: _adminadmin_
-8. qBittorrent version: Select the qBitorrent server veriosn you are using. To know your qBittorrent server version follow (these steps)[https://github.com/lgallard/qBittorrent-Client/wiki/How-to-know-your-qBittorrent-version]:
+8. qBittorrent version: Select your qBittorrent server version. To know your qBittorrent server version follow (these steps)[https://github.com/lgallard/qBittorrent-Client/wiki/How-to-know-your-qBittorrent-version]:
 
 
 ## Other settings
