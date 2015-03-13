@@ -16,25 +16,18 @@ To connect to qBittorrent you must provide the following values:
 4. **Enable https**: If your need to connect to your qBittorrent server over https, check this option.
 5. **Connection port**: Port where your qBittorrent server is listening. By default is  _8080_.
 6. **Username**: The username used to connect to your qBittorrent server.  Default: _admin_
-7. Password: The password used to connect to your qBittorrent server.  Default: _adminadmin_
-8. qBittorrent version: Select your qBittorrent server version. To know your qBittorrent server version follow (these steps)[https://github.com/lgallard/qBittorrent-Client/wiki/How-to-know-your-qBittorrent-version]:
-
-
-## Other settings
-There are other settings you can set to change the client's behaviour:
+7. **Password**: The password used to connect to your qBittorrent server.  Default: _adminadmin_
+8. **qBittorrent version**: Select your qBittorrent server version. To know your qBittorrent server version follow [these steps](https://github.com/lgallard/qBittorrent-Client/wiki/How-to-know-your-qBittorrent-version):
+9. **Refresh automatically**: Check this to enable automatic checking
+10. **Refresh every...**: Here you can set the refresh interval
+11. **Enable notifications**: When check, completed torrents are notified.
+12. **Check torrents every...**: Here you can set how often completed torrents are checked
+13. **Connection timeout**: Timeout in second until a connection is established. Default 5 seconds.
+14. **Data timeout**: Timeout in seconds to wait for data. Default 8 seconds. If you have a slow connection you can increase this value to wait for data.
+15. **Sort by**: Choose the sorting method among Name, ETA, Priority, Progress, Ratio, Upload speed and Download speed.
+16. **Reversed order**: Reverse the results of the sorting criterion.
+17. **Use dark theme**: When checked the client uses the dark theme. You will need to restart the application to changed take effect.
+18. **Show speeds an totals**: Show upload and download speeds and totals before the torrent list
 
 ![Other settings 1](https://farm8.staticflickr.com/7621/16796592402_f42d3a0355_z.jpg)
-
-9. Refresh automatically:
-10. Refresh every...:
-11. Enable notifications:
-12. Check torrents every...:
-13. Connection timeout:
-14. Data timeout:
-
 ![Other settings 2](https://farm9.staticflickr.com/8700/16611564819_ee207c47a2_z.jpg)
-
-15. Sort by:
-16. **Reversed order**:
-17. **Use dark theme**: When checked the client uses the dark theme. You will need to restart the application to changed take efect.
-18. **Show speeds an totals**: Show upload and download speeds and totals before the torrent list
