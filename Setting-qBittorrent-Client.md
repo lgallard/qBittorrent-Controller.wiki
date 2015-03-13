@@ -21,7 +21,20 @@ To connect to qBittorrent you must provide the following values:
 
 
 ## Other settings
+There are other settings you can set to change the client's behaviour:
 
 ![Other settings 1](https://farm8.staticflickr.com/7621/16796592402_f42d3a0355_z.jpg)
 
+9. Refresh automatically:
+10. Refresh every...:
+11. Enable notifications:
+12. Check torrents every...:
+13. Connection timeout:
+14. Data timeout:
+
 ![Other settings 2](https://farm9.staticflickr.com/8700/16611564819_ee207c47a2_z.jpg)
+
+15. Sort by:
+16. **Reversed order**:
+17. **Use dark theme**: When checked the client uses the dark theme. You will need to restart the application to changed take efect.
+18. **Show speeds an totals**: Show upload and download speeds and totals before the torrent list
