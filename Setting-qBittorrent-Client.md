@@ -5,8 +5,7 @@ To start using the client, set your qBittorrent server's settings and account by
 ![Settings](https://farm8.staticflickr.com/7628/16590401197_c6770efdc5_z.jpg)
 
 
-## Basic settings
-To connect to qBittorrent you must provide the following values:
+Then you must provide the following values:
 
 ![Basic settings](https://farm9.staticflickr.com/8617/16797680805_e70e0d69f6_z.jpg)
 
@@ -29,6 +28,5 @@ To connect to qBittorrent you must provide the following values:
 17. **Use dark theme**: When checked the client uses the dark theme. You will need to restart the application to changed take effect.
 18. **Show speeds an totals**: Show upload and download speeds and totals before the torrent list
 
-## Other settings
 ![Other settings 1](https://farm8.staticflickr.com/7621/16796592402_f42d3a0355_z.jpg)
 ![Other settings 2](https://farm9.staticflickr.com/8700/16611564819_ee207c47a2_z.jpg)
