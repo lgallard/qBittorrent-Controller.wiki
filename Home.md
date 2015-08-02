@@ -1,8 +1,8 @@
-![qBittorrent Client for Android](https://farm8.staticflickr.com/7524/15719557235_fb2dbc1255.jpg)
+![qBittorrent Controller](https://farm1.staticflickr.com/306/20224244051_254332e329.jpg)
 
-Here you will find information about how to set up your qBittorrent Client for Android!
+Here you will find information about how to set up qBittorrent Controller!
 
-- [Setting qBittorrent Client](https://github.com/lgallard/qBittorrent-Client/wiki/Setting-qBittorrent-Client)
+- [Setting qBittorrent Controller](https://github.com/lgallard/qBittorrent-Client/wiki/Setting-qBittorrent-Controller)
 - [How to know your qBittorrent server's IP address](https://github.com/lgallard/qBittorrent-Client/wiki/How-to-know-your-qBittorrent-server's-IP-address)
 - [How to enable the qBittorrent Web UI](https://github.com/lgallard/qBittorrent-Client/wiki/How-to-enable-the-qBittorrent-Web-UI)
 - [How to know your qBittorrent version](https://github.com/lgallard/qBittorrent-Client/wiki/How-to-know-your-qBittorrent-version)
