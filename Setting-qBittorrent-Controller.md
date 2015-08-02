@@ -1,6 +1,6 @@
 **NOTE:** Before connecting the Android Application you have to [enable the Web UI in qBittorrent server](https://github.com/lgallard/qBittorrent-Client/wiki/How-to-enable-the-qBittorrent-Web-UI)
 
-To start using the client, set your qBittorrent server's settings and account by selecting _**Settings**_ from the left menu as shown:
+To start using the app, set your qBittorrent server's settings and account by selecting _**Settings**_ from the left menu as shown:
 
 ![Settings](https://farm8.staticflickr.com/7628/16590401197_c6770efdc5_z.jpg)
 
@@ -25,7 +25,7 @@ Then you must provide the following values:
 14. **Data timeout**: Timeout in seconds to wait for data. Default 8 seconds. If you have a slow connection you can increase this value to wait for data.
 15. **Sort by**: Choose the sorting method among Name, ETA, Priority, Progress, Ratio, Upload speed and Download speed.
 16. **Reversed order**: Reverse the results of the sorting criterion.
-17. **Use dark theme**: When checked the client uses the dark theme. You will need to restart the application to changed take effect.
+17. **Use dark theme**: When checked the app uses the dark theme. You will need to restart the application to changed take effect.
 18. **Show speeds an totals**: Show upload and download speeds and totals before the torrent list
 
 ![Other settings 1](https://farm8.staticflickr.com/7621/16796592402_f42d3a0355_z.jpg)
