@@ -4,9 +4,11 @@
 
 To start using the app, set your qBittorrent server's settings and account by selecting _**Settings**_ from the left menu as shown:
 
-![Settings](https://c1.staticflickr.com/1/666/23125100404_5eaeb2b9a5_b.jpg)
+![Settings](https://c2.staticflickr.com/6/5739/23457569420_ac9b69c0ac_c.jpg)
 
 Then you must provide the following values:
+
+![Settings values](https://c1.staticflickr.com/1/666/23125100404_5eaeb2b9a5_b.jpg)
 
 1. **Choose a qBittorrent server**: If you are using the Pro version you can choose among three server settings. On the free version there only one server setting available
 2. **Connection Host** : Here you can set a hostname or IP address. If your qbittorrent is at _<http://myserver.domain.com>_, just type _myserver.domain.com_ without the protocol _http://_ prefix. You can also use your qBittorrent's IP Address. Example: _192.168.1.124_. To know your qBitorrent's IP address follow [these steps](https://github.com/lgallard/qBittorrent-Client/wiki/How-to-know-your-qBittorrent-server's-IP-address).
