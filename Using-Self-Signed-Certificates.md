@@ -5,7 +5,7 @@ Due to Google is now more strict in the handling of SSL certificates in Android,
 1.  Generate a Private Key
 
    ```
-   openssl genrsa -des3 -out server.key 1024
+   openssl genrsa -des3 -out qbserver.key 1024
    ```
 
 2. Generate a CSR (Certificate Signing Request)
