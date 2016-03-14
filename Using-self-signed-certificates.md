@@ -34,6 +34,7 @@ openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
 Reference: http://www.akadia.com/services/ssh_test_certificate.html
 
 
+
 ###Creating the BKS keystore using Portecle
 
 Portecle is a user friendly GUI application for creating, managing and examining keystores and more. This is the easies way.
