@@ -34,15 +34,11 @@ Due to Google is now more strict in the handling of SSL certificates in Android,
    openssl rsa -in server.key.org -out server.key
    ```
 
-.4 Generating a Self-Signed Certificate
+4. Generating a Self-Signed Certificate
 
    ```
    openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
    ```
-
-
-
-
 
 
 ###Creating the BKS keystore using Portecle
