@@ -58,11 +58,8 @@ Download the latest Bouncy Castle Provider from <a href="https://www.bouncycastl
 wget https://www.bouncycastle.org/download/bcprov-jdk15on-154.jar
 ```
 
-   
 ```
-keytool -importcert -v -trustcacerts -file qbserver.crt -alias your.domain.com -keystore qbc.bks 
--provider org.bouncycastle.jce.provider.BouncyCastleProvider -providerpath ./bcprov-jdk15on-154.jar 
--storetype BKS -storepass 'testtest'
+keytool -provider org.bouncycastle.jce.provider.BouncyCastleProvider -providerpath ./bcprov-jdk15on-154.jar -importcert -v -trustcacerts -file qbserver.crt -alias your.domain.com -keystore qbc.bks -storetype BKS -storepass 'testtest'
 ```
 
 ###Using the BKS keystore in qBittorrent Controller
