@@ -2,7 +2,7 @@ Due to Google is now more strict in the handling of SSL certificates in Android,
 
 This document explains how to generate the self-signed certificate, how to create a BKS file with that certificate, and how to use it in qBittorrent Controller.
 
-###Generate a self-signed certificate
+###Self-signed certificate generation
 
 1.  Generate a Private Key
 
