@@ -54,11 +54,16 @@ TODO
 
 Download the latest Bouncy Castle Provider from <a href="https://www.bouncycastle.org/latest_releases.html" target="_blank">here</a>. This examples uses version jdk15on-154
 
+```
+wget https://www.bouncycastle.org/download/bcprov-jdk15on-154.jar
+```
 
-keytool -importcert -v -trustcacerts -file "cacert.pem" -alias ca -keystore "mySrvTruststore.bks" -provider org.bouncycastle.jce.provider.BouncyCastleProvider -providerpath "bcprov-jdk16-145.jar" -storetype BKS -storepass testtest
-
-
-TODO
+   
+```
+keytool -importcert -v -trustcacerts -file qbserver.crt -alias your.domain.com -keystore qbc.bks 
+-provider org.bouncycastle.jce.provider.BouncyCastleProvider -providerpath ./bcprov-jdk15on-154.jar 
+-storetype BKS -storepass 'testtest'
+```
 
 ###Using the BKS keystore in qBittorrent Controller
 
@@ -67,3 +72,5 @@ TODO
 ### References ###
 	
 * <a href="http://www.akadia.com/services/ssh_test_certificate.html" target="_blank">How to create a self-signed SSL Certificate</a>
+* <a href="http://stackoverflow.com/questions/4065379/how-to-create-a-bks-bouncycastle-format-java-keystore-that-contains-a-client-c" target="_blank">How to create a BKS (BouncyCastle) format Java Keystore that contains a client certificate chain</a>
+
