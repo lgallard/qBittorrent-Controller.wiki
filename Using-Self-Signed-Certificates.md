@@ -52,7 +52,8 @@ TODO
 
 ###Creating the BKS keystore using keytool
 
-Download the latest Bouncy Castle Provider from [here](https://www.bouncycastle.org/latest_releases.html). This examples uses version jdk15on-154
+Download the latest Bouncy Castle Provider from <a href="https://www.bouncycastle.org/latest_releases.html" target="_blank">here</a>. This examples uses version jdk15on-154
+
 
 keytool -importcert -v -trustcacerts -file "cacert.pem" -alias ca -keystore "mySrvTruststore.bks" -provider org.bouncycastle.jce.provider.BouncyCastleProvider -providerpath "bcprov-jdk16-145.jar" -storetype BKS -storepass testtest
 
@@ -65,4 +66,4 @@ TODO
 
 ### References ###
 	
-* [How to create a self-signed SSL Certificate](http://www.akadia.com/services/ssh_test_certificate.html)
+* <a href="http://www.akadia.com/services/ssh_test_certificate.html" target="_blank">How to create a self-signed SSL Certificate</a>
