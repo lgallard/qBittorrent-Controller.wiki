@@ -11,7 +11,7 @@ Due to Google is now more strict in the handling of SSL certificates in Android,
 2. Generate a CSR (Certificate Signing Request)
 
    ```
-   openssl req -new -key server.key -out server.csr
+   openssl req -new -key qbserver.key -out qbserver.csr
    ```
 
    ```
@@ -22,7 +22,8 @@ Due to Google is now more strict in the handling of SSL certificates in Android,
    Organizational Unit Name (eg, section) []: Information Technology
    Common Name (eg, your name or your server's hostname) []: your.domain.com
    Email Address []: youremail@domain.com
-   Please enter the following 'extra' attributes to be sent with your certificate request
+   Please enter the following 'extra' attributes
+    to be sent with your certificate request
    A challenge password []:
    An optional company name []:
    ```
@@ -30,14 +31,14 @@ Due to Google is now more strict in the handling of SSL certificates in Android,
 3. Remove Passphrase from Key
 
    ```
-   cp server.key server.key.org
-   openssl rsa -in server.key.org -out server.key
+   cp qbserver.key qbserver.key.org
+   openssl rsa -in qbserver.key.org -out qbserver.key
    ```
 
 4. Generating a Self-Signed Certificate
 
    ```
-   openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
+   openssl x509 -req -days 730 -in qbserver.csr -signkey qbserver.key -out qbserver.crt
    ```
 
 
