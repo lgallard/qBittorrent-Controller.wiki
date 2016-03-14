@@ -1,4 +1,4 @@
-Due to Google is now more strict in the handling of SSL certificate in Android, they forced developers stop using insecure implementations for self-signed certificates. To accomplish this now you must generate a BouncyCastle Keystore (BKS).
+Due to Google is now more strict in the handling of SSL certificates in Android, they forced developers stop using insecure implementations for self-signed certificates. To accomplish this now you must generate a BouncyCastle Keystore (BKS).
 
 ###Generate a self-signed certificate
 
