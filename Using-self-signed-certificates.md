@@ -1,7 +1,37 @@
 Due to Google is now more strict in the handling of SSL certificate in Android, they forced developers stop using insecure implementations for self-signed certificates. To accomplish this now you must generate a BouncyCastle Keystore (BKS).
 
 ###Generate a self-signed certificate
-TODO
+
+Step 1: Generate a Private Key
+
+openssl genrsa -des3 -out server.key 1024
+
+Step 2: Generate a CSR (Certificate Signing Request)
+openssl req -new -key server.key -out server.csr
+
+Country Name (2 letter code) [GB]:US
+State or Province Name (full name) [Berkshire]:FL
+Locality Name (eg, city) [Newbury]:Miami
+Organization Name (eg, company) [My Company Ltd]:None Ltd
+Organizational Unit Name (eg, section) []:Information Technology
+Common Name (eg, your name or your server's hostname) []:your.domain.com
+Email Address []:youremail@domain.com
+Please enter the following 'extra' attributes
+to be sent with your certificate request
+A challenge password []:
+An optional company name []:
+
+Step 3: Remove Passphrase from Key
+
+cp server.key server.key.org
+openssl rsa -in server.key.org -out server.key
+
+Step 4: Generating a Self-Signed Certificate
+
+openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
+
+
+Reference: http://www.akadia.com/services/ssh_test_certificate.html
 
 
 ###Creating the BKS keystore using Portecle
