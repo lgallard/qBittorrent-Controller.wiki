@@ -46,9 +46,14 @@ This document explains how to generate the self-signed certificate, how to creat
 
 ###Creating the BKS keystore using Portecle
 
-Portecle is a user friendly GUI application for creating, managing and examining keystores and more. This is the easies way.
+Portecle is a user friendly GUI application for creating, managing and examining keystores and more. This is the easies way. 
 
-You can download Portecle from here
+You can download Portecle from here, the follow these steps:
+
+
+![New Keystore](https://c2.staticflickr.com/2/1645/25843963135_3f150e17fa_z.jpg)
+
+
 
 TODO
 
@@ -72,4 +77,3 @@ TODO
 	
 * <a href="http://www.akadia.com/services/ssh_test_certificate.html" target="_blank">How to create a self-signed SSL Certificate</a>
 * <a href="http://stackoverflow.com/questions/4065379/how-to-create-a-bks-bouncycastle-format-java-keystore-that-contains-a-client-c" target="_blank">How to create a BKS (BouncyCastle) format Java Keystore that contains a client certificate chain</a>
-
