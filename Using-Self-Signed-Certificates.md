@@ -50,12 +50,23 @@ Portecle is a user friendly GUI application for creating, managing and examining
 
 You can download Portecle from here, the follow these steps:
 
-
 ![New Keystore](https://c2.staticflickr.com/2/1645/25843963135_3f150e17fa_z.jpg)
 
-
-
-TODO
+<details> 
+  <summary> ======= **Click here to see the remaining Screenshots** =======</summary>
+![BKS](https://c2.staticflickr.com/2/1516/25723034052_528a59cd19_z.jpg)
+![Import Trusted Certificate](https://c2.staticflickr.com/2/1505/25543273530_fc3cbde9c7_o.png)
+![qbserver.crt](https://c2.staticflickr.com/2/1462/25843963225_7c33e8f961_o.png)
+![Could not establish...](https://c2.staticflickr.com/2/1500/25213454164_b030a52456_o.png)
+![Certificate deteails](https://c2.staticflickr.com/2/1563/25723034162_47c50083c8_o.png)
+![Accept the certificate?](https://c2.staticflickr.com/2/1539/25817919246_2eb475ccbf_o.png)
+![Alias](https://c2.staticflickr.com/2/1673/25217386103_675d0ee11b_o.png)
+![Import sucessful](https://c2.staticflickr.com/2/1712/25843963385_c8bd635e7f_o.png)
+![Imported certificate](https://c2.staticflickr.com/2/1537/25843963425_587aba4cd4_o.png)
+![Save Keystore](https://c2.staticflickr.com/2/1669/25817919406_816bbb7ddb_o.png)
+![Set Keystore Password](https://c2.staticflickr.com/2/1644/25843963465_560e97e273_o.png)
+![Save Keystore As](https://c2.staticflickr.com/2/1691/25843963515_aeb861428e_o.png)
+</details>
 
 ###Creating the BKS keystore using keytool
 
