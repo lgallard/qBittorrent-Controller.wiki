@@ -53,7 +53,7 @@ You can download Portecle from here, the follow these steps:
 ![New Keystore](https://c2.staticflickr.com/2/1645/25843963135_3f150e17fa_z.jpg)
 
 <details> 
-  <summary> ======= **Click here to see the remaining Screenshots** =======</summary>
+  <summary> ======= **Click here to see the remaining screenshots** =======</summary>
 ![BKS](https://c2.staticflickr.com/2/1516/25723034052_528a59cd19_z.jpg)
 ![Import Trusted Certificate](https://c2.staticflickr.com/2/1505/25543273530_fc3cbde9c7_o.png)
 ![qbserver.crt](https://c2.staticflickr.com/2/1462/25843963225_7c33e8f961_o.png)
