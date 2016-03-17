@@ -86,22 +86,19 @@ keytool -provider org.bouncycastle.jce.provider.BouncyCastleProvider -providerpa
 2. And then go to Advanced settings
 3. In Advanced,  enable the https
 4. Then touch on Self-signed certificate keystore
-
-
+<BR/>
    ![Settings](https://c2.staticflickr.com/2/1506/25823724346_bd6c429cd3.jpg)
    ![Enable https](https://c2.staticflickr.com/2/1570/25728830852_250595e173.jpg)
-
+<BR/>
 5. Browse to the directory paths where the keystore was saved
 6. Choose the keystore file
-
-
+<BR/>
    ![Download directory](https://c2.staticflickr.com/2/1598/25549072170_46196d9ec0.jpg)
    ![Keystore](https://c2.staticflickr.com/2/1539/25728832172_6c0b2f8649.jpg)
-
+<BR/>
 7. Check your keystore file was chose
 8. Set your keystore password (or leave it b kank if apply)
-
-
+<BR/>
    ![Checking](https://c2.staticflickr.com/2/1592/25823727286_51a2243781.jpg)
    ![Keystore password](https://c2.staticflickr.com/2/1661/25850123935_8dc04f186d.jpg)
 
