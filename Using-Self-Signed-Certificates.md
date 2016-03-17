@@ -100,15 +100,14 @@ keytool -provider org.bouncycastle.jce.provider.BouncyCastleProvider -providerpa
    ![Keystore](https://c2.staticflickr.com/2/1539/25728832172_6c0b2f8649.jpg)
 <BR/>
 <BR/>
-7. Check your keystore file was chose
+7. Check you chose the correct keystore file
 8. Set your keystore password (or leave it b kank if apply)
 <BR/>
 <BR/>
    ![Checking](https://c2.staticflickr.com/2/1592/25823727286_51a2243781.jpg)
    ![Keystore password](https://c2.staticflickr.com/2/1661/25850123935_8dc04f186d.jpg)
 <BR/>
-<BR/>
-<BR/>
+
 ### References ###
 	
 * <a href="http://www.akadia.com/services/ssh_test_certificate.html" target="_blank">How to create a self-signed SSL Certificate</a>
