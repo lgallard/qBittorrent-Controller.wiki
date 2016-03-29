@@ -7,4 +7,4 @@ Here you will find information about how to set up qBittorrent Controller!
 - [How to enable the qBittorrent Web UI](https://github.com/lgallard/qBittorrent-Client/wiki/How-to-enable-the-qBittorrent-Web-UI)
 - [How to know your qBittorrent version](https://github.com/lgallard/qBittorrent-Client/wiki/How-to-know-your-qBittorrent-version)
 - [Using Self-Signed Certificates](https://github.com/lgallard/qBittorrent-Controller/wiki/Using-Self-Signed-Certificates)
-
+- [HTTPS with with trusted certificate seems to be broken](https://github.com/lgallard/qBittorrent-Controller/wiki/HTTPS-with-with-trusted-certificate)
