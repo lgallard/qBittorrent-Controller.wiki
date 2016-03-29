@@ -1,5 +1,3 @@
-# HTTPS with with trusted certificate seems to be broken
-
 **Problem**
 
 Youy have a server publicly accessible, encrypted with a certificate issued by valid CA (example, startssl.com).
