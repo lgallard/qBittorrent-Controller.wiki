@@ -1,4 +1,4 @@
-**Problem:**
+**Problem**
 
 Youy have a server publicly accessible, encrypted with a certificate issued by valid CA (example, startssl.com).
 When opening the web interface in a browser it works fine and Chrome has no problem with the certificate nor the issuer's certificate for that matter.
@@ -6,7 +6,8 @@ But after one of the recent updates of the qBittorrent Controller, (2-3 months o
 Since the certificate is not self-signed you have not provided keystore nor keystore password.
 
 
-**Solution:**
+**Solution**
+
 @thetrompf found and share a workaround here [HTTPS with with trusted certificate seems to be broken](https://github.com/lgallard/qBittorrent-Controller/issues/75)
 
 Apparently qbittorrent-nox does not comply the strict SSL policies chrome on mobile requires, so you have to use nginx to resolve the SSL layer and then proxy pass to the qBittorrent Web UI via http, so no SSL enabled at the qBittorrent Web UI end.
