@@ -101,7 +101,7 @@ keytool -provider org.bouncycastle.jce.provider.BouncyCastleProvider -providerpa
 <BR/>
 <BR/>
 7. Check you chose the correct keystore file
-8. Set your keystore password (or leave it b kank if apply)
+8. Set your keystore password (or leave it blank if doesn't apply)
 <BR/>
 <BR/>
    ![Checking](https://c2.staticflickr.com/2/1592/25823727286_51a2243781.jpg)
