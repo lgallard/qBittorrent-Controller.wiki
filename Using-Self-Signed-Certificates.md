@@ -2,7 +2,7 @@ Due to Google is now more strict in the handling of SSL certificates in Android,
 
 This document explains how to generate the self-signed certificate, how to create a BKS file with that certificate, and how to use it in qBittorrent Controller.
 
-###Self-signed certificate generation
+### Self-signed certificate generation
 
 1.  Generate a Private Key
 
@@ -44,7 +44,7 @@ This document explains how to generate the self-signed certificate, how to creat
    ```
 
 
-###Creating the BKS keystore using Portecle
+### Creating the BKS keystore using Portecle
 
 Portecle is a user friendly GUI application for creating, managing and examining keystores and more. This is the easies way. 
 
@@ -54,6 +54,7 @@ You can download Portecle from here, the follow these steps:
 
 <details> 
   <summary> ======= **Click here to see the remaining screenshots** =======</summary>
+
 ![BKS](https://c2.staticflickr.com/2/1516/25723034052_528a59cd19_z.jpg)
 ![Import Trusted Certificate](https://c2.staticflickr.com/2/1505/25543273530_fc3cbde9c7_o.png)
 ![qbserver.crt](https://c2.staticflickr.com/2/1462/25843963225_7c33e8f961_o.png)
@@ -68,7 +69,7 @@ You can download Portecle from here, the follow these steps:
 ![Save Keystore As](https://c2.staticflickr.com/2/1691/25843963515_aeb861428e_o.png)
 </details>
 
-###Creating the BKS keystore using keytool
+### Creating the BKS keystore using keytool
 
 Download the latest Bouncy Castle Provider from <a href="https://www.bouncycastle.org/latest_releases.html" target="_blank">here</a>. This examples uses version jdk15on-154
 
@@ -80,7 +81,7 @@ wget https://www.bouncycastle.org/download/bcprov-jdk15on-154.jar
 keytool -provider org.bouncycastle.jce.provider.BouncyCastleProvider -providerpath ./bcprov-jdk15on-154.jar -importcert -v -trustcacerts -file qbserver.crt -alias your.domain.com -keystore qbc.bks -storetype BKS -storepass 'testtest'
 ```
 
-###Using the BKS keystore in qBittorrent Controller
+### Using the BKS keystore in qBittorrent Controller
 
 1. In Settings configure your hostname
 2. And then go to Advanced settings
