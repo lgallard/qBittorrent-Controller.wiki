@@ -1,4 +1,4 @@
-![qBittorrent Controller](https://farm1.staticflickr.com/306/20224244051_254332e329.jpg)
+![qBittorrent Controller](https://github.com/lgallard/lgallard.github.io/blob/master/images/qbittorrent-controller.png)
 
 Here you will find information about how to set up qBittorrent Controller!
 
